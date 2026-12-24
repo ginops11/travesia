@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Travesía",
+      "hasCanvas": false,
+      "bodyTextLen": 1826,
+      "bodyTextHash": "8d1f2f14bc92a76bb709644297652848ac623ac3ee59eb53477480b2dd87efbf",
+      "bodyTextPrefix": "TRAVESÍA El viaje Tablero Calendario Cotizaciones Personas Saldo",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Travesía",
+      "hasCanvas": false,
+      "bodyTextLen": 1711,
+      "bodyTextHash": "2f0caf9668f7457eae4618ec1301f51335ea5104a91f486410e5afd0944e4534",
+      "bodyTextPrefix": "TRAVESÍA Quito con amigos Quito, Ecuador · 10 abr 2026 – 16 abr ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
